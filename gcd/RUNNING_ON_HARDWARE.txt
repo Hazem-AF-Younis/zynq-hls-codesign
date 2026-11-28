@@ -1,0 +1,29 @@
+This File contains information on execution of hardware implemented GCD algorithm on Zybo Z7-10 board:
+
+1.	Launch Vivado Design Suite
+
+2.	open project> "newboard"
+
+3.	Launch SDK terminal --> File> Launch SDK
+
+4.	select the SDK terminal located on the bottom and connect to the
+	SERIAL PORT that is attached to the board
+
+5.	Make sure Baud rate is set to 115200
+
+6.	after connecting to the board, program FPGA to download your
+	implemented design to the board --> Xilinx>program FPGA
+
+7.	"Done" LED will set a green light if step 6 is successful
+
+8. 	Run the "gh" project on hardware system debugger
+
+9.	select SDK terminal to view outputs and enter user input
+
+10. 	User is prompted for input "A", type a positive integer in the SDK terminal
+
+11.	User is prompted for input "B", type a second positive integer in the SDK terminal
+
+13.	The function will calculate the results and output a value for your GCD based on both user inputs
+
+14.	Function will return time elapsed during run
