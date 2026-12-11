@@ -1,6 +1,6 @@
 # Hardware/software co-design on a Zynq FPGA (Vivado HLS)
 
-Design assignments from EEDG 6370 Reconfigurable Systems at UT Dallas (Fall 2019), done in a two-person team with Pranav Jayaram. Each design starts as C/C++, is turned into a hardware IP block with Vivado high-level synthesis (HLS), is placed in a Vivado block design beside the Zynq's ARM core, and is driven from an ARM application that compares hardware and software run times.
+Design assignments from EEDG 6370 Reconfigurable Systems at UT Dallas (Fall 2019). Each design starts as C/C++, is turned into a hardware IP block with Vivado high-level synthesis (HLS), is placed in a Vivado block design beside the Zynq's ARM core, and is driven from an ARM application that compares hardware and software run times.
 
 ![Vivado block design for the GCD accelerator](docs/block-design.png)
 
